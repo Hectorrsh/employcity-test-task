@@ -6,7 +6,7 @@ API-тесты для Spring PetClinic REST.
 
 - Java 17
 - Spring Boot
-- Gradle 8.x
+- Gradle 8.0
 - JUnit 5
 - RestAssured
 - AssertJ

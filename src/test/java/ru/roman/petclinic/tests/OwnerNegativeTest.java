@@ -38,7 +38,7 @@ class OwnerNegativeTest extends BaseTest {
         assertAll(
                 () -> assertThat(errorResponse.type())
                         .as("type ошибки")
-                        .isEqualTo("http://localhost:9966/petclinic/api/owner/%d"),
+                        .isEqualTo("http://localhost:9966/petclinic/api/owner"),
                 () -> assertThat(errorResponse.title())
                         .as("title ошибки")
                         .isEqualTo("NoResourceFoundException"),
@@ -59,6 +59,6 @@ class OwnerNegativeTest extends BaseTest {
                         )
         );
 
-        // Расхождение с контрактом
+        // Фактический ответ API не соответствует описанному контракту
     }
 }
